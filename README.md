@@ -11,7 +11,8 @@ Open an enchanted book, choose the relationship you share with the author and se
 - Seven relationship paths: close connection, family, friend, acquaintance, colleague, mentor and a connection beyond labels.
 - Interactive 3D paper-turn animations: drag either folded corner, tap a corner or swipe on a touch screen.
 - Hidden constellation messages, wish bottles, a sealed letter and a lantern release.
-- An illustrated PNG keepsake and an optional guestbook.
+- A procedural celestial keepsake matched to each relationship, with three color palettes per path and randomized starfields. Preview, regenerate and save a 1080 × 1500 PNG.
+- An optional guestbook that can open a prefilled WhatsApp message for the author.
 - Optional synthesized ambient music, keyboard navigation and reduced-motion support.
 
 ## Run locally
@@ -36,6 +37,8 @@ index.html          Page shell and accessible controls
 style.css           Storybook styling, responsive layout and 3D effects
 story.js            Story paths, illustrations, interactions and audio
 flip.js             Pointer-driven page-turn animation and swipe handling
+keepsake.js         Relationship-specific celestial art and PNG export
+guestbook.js        WhatsApp message composition and author gift-link setup
 assets/forest.webp  AI-generated enchanted forest background
 ```
 
@@ -45,7 +48,17 @@ HTML5, CSS3, vanilla JavaScript, Canvas API, Pointer Events, Web Audio API and l
 
 ## Privacy
 
-Relationship selections, reading progress and guestbook notes are stored on the recipient's device. Notes are not automatically transmitted to the author. Recipients can manually copy or share a message if they choose.
+Relationship selections, reading progress and guestbook drafts are stored on the recipient's device. Notes are never sent automatically. The recipient can copy a note or open WhatsApp with the note prefilled, review it and press Send. No phone number is embedded in the source code.
+
+## Prepare a gift link
+
+1. Open your deployed website with `#prepare` appended to its URL.
+2. Enter your WhatsApp number with its international country code.
+3. Create and copy the gift link. Send it privately to Little Star.
+
+The destination number is included in the link's URL fragment (`#wa=...`), so the recipient can see it. Do not share your personalized link in a public GitHub repository or showcase. Use the unpersonalized site URL for public demos; without a destination number, the guestbook opens WhatsApp's contact selection.
+
+The storybook itself is frontend-only. WhatsApp is an optional external messaging service.
 
 ## Deployment
 
@@ -53,6 +66,6 @@ Deploy the repository root to any static hosting provider, such as GitHub Pages,
 
 ## Testing
 
-Forward and backward corner drags, cancelled turns, corner taps and fallback navigation were verified in desktop Chrome. Touch gestures are implemented for mobile and tablet, but should be checked on physical devices before the final sprint submission.
+Forward and backward corner drags, cancelled turns, corner taps and fallback navigation were verified in desktop Chrome. The family keepsake preview and regeneration were verified in desktop Chrome, as was personalized WhatsApp gift-link creation using a sample number. No WhatsApp message was sent during testing. Touch gestures are implemented for mobile and tablet, but should be checked on physical devices before the final sprint submission.
 
 Made with warmth, for Little Star.

@@ -61,3 +61,27 @@ footer{display:flex;justify-content:center;align-items:center;gap:15px;flex-wrap
   .page-leaf.leaf-backward{transform-origin:right center}
 }
 @media(prefers-reduced-motion:reduce){.page-leaf{transition:none!important}.book .flip-corner{transition:none}}
+/* Celestial keepsake gallery */
+.keepsake-dialog{box-sizing:border-box;background:radial-gradient(ellipse at 50% 0%,#263c4d,#111d2b 65%);border:1px solid #c6aa72;color:#f4e6cc;width:min(568px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);overflow-y:auto;padding:20px 22px 18px;border-radius:9px;box-shadow:0 24px 85px #000a;text-align:center}
+.keepsake-dialog::backdrop{background:#060c15d9;backdrop-filter:blur(7px)}
+.keepsake-top{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#d7be89;font-size:11px;letter-spacing:2.6px}
+.keepsake-close{background:#ffffff08;border:1px solid #d5bb7b53;border-radius:50%;width:34px;height:34px;color:#e8d6b2;font-size:24px;line-height:1}
+.keepsake-dialog h2{font-size:clamp(21px,4vw,29px);font-weight:normal;color:#f5e5be;margin:10px 0 7px}
+.keepsake-dialog p{font-size:14px;line-height:1.45;margin:0 0 12px;color:#d0d6dc}
+.keepsake-frame{width:min(100%,320px);margin:0 auto 17px;padding:5px;background:#c6aa7350;box-shadow:0 8px 30px #0006;border:1px solid #bfa36c66}
+.keepsake-frame canvas{display:block;width:100%;height:auto;background:#0e1627}
+.keepsake-actions{display:flex;justify-content:center;align-items:stretch;gap:8px;flex-wrap:wrap}
+.keepsake-actions .gold-button{padding:11px 20px;box-shadow:0 3px 13px #0003;white-space:nowrap}
+.keepsake-secondary{color:#c8dbed;background:#23364c;border:1px solid #85a0bb77;border-radius:4px;padding:11px 15px;font-size:15px}
+.keepsake-secondary:hover{background:#385272}
+#keepsake-status{min-height:18px;margin:9px 0 0;color:#dec68b;font-size:12px}
+@media(max-width:430px){.keepsake-dialog{padding:14px 13px 12px}.keepsake-frame{width:min(100%,252px)}.keepsake-actions .gold-button,.keepsake-secondary{padding:10px 12px;font-size:14px}.keepsake-top{font-size:10px;letter-spacing:1.8px}}
+.whatsapp-button{border:1px solid #548876;background:#224d40;color:#fff3d7;border-radius:4px;padding:11px 15px;font-size:15px}
+.whatsapp-button:hover{background:#326b56}
+.gift-setup-dialog{text-align:left}
+.gift-setup-dialog h2{margin:14px 0 9px}
+.gift-setup-dialog label{display:block;margin:14px 0 6px;font-size:14px;color:#e8d9b9}
+.gift-setup-dialog input,.gift-setup-dialog textarea{width:100%;box-sizing:border-box;background:#0b1624;color:#f4e6cc;border:1px solid #9eafbd88;border-radius:4px;padding:11px 13px;font-size:16px}
+.gift-setup-dialog .gold-button{margin-top:9px;width:100%;padding:11px 14px}
+.gift-setup-dialog #gift-copy{width:100%;margin-top:9px}
+.gift-setup-dialog #gift-status{margin-top:10px}

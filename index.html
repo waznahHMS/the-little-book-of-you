@@ -13,8 +13,32 @@
 <nav id="navigation" hidden aria-label="Story navigation"><button id="prev" class="nav-button">Previous page</button><div class="reading-status"><span id="flip-hint">Drag a page corner or swipe</span><div id="progress" aria-label="Reading progress"></div></div><button id="next" class="nav-button primary">Turn page <span aria-hidden="true">›</span></button></nav>
 </main>
 <footer><span>Made with a little magic, for you.</span><button id="about" class="text-btn">About this book</button></footer>
-<dialog id="about-dialog"><div class="dialog-ornament">✧</div><h2>A little book, a little magic.</h2><p>This is a small gift from Waz. Your chosen relationship and reading progress stay on this device. Nothing is sent to the author automatically.</p><p>Use the sound switch if you wish. You can change your story at any time. No real name is needed.</p><button id="close-dialog" class="gold-button">Return to the story</button></dialog>
+<dialog id="about-dialog"><div class="dialog-ornament">✧</div><h2>A little book, a little magic.</h2><p>This is a small gift from Waz. Your chosen relationship, reading progress and draft note stay on this device. A note reaches Waz only if you choose to send it through WhatsApp or share it manually.</p><p>Use the sound switch if you wish. You can change your story at any time. No real name is needed.</p><button id="close-dialog" class="gold-button">Return to the story</button></dialog>
+<dialog id="keepsake-dialog" class="keepsake-dialog" aria-labelledby="keepsake-name">
+  <div class="keepsake-top"><span>✧ CELESTIAL KEEPSAKE</span><button type="button" id="keepsake-close" class="keepsake-close" aria-label="Close keepsake preview">×</button></div>
+  <h2 id="keepsake-name">Your little universe</h2>
+  <p id="keepsake-caption">A unique piece of the night sky, made for you.</p>
+  <div class="keepsake-frame"><canvas id="keepsake-canvas" role="img" width="1080" height="1500"></canvas></div>
+  <div class="keepsake-actions"><button type="button" id="keepsake-regenerate" class="keepsake-secondary">Generate another sky</button><button type="button" id="keepsake-save" class="gold-button">Save PNG</button></div>
+  <p id="keepsake-status" role="status"></p>
+</dialog>
+<dialog id="gift-setup-dialog" class="keepsake-dialog gift-setup-dialog" aria-labelledby="gift-setup-title">
+  <div class="keepsake-top"><span>✧ AUTHOR'S DESK</span><button type="button" id="gift-close" class="keepsake-close" aria-label="Close gift setup">×</button></div>
+  <h2 id="gift-setup-title">Prepare a gift link</h2>
+  <p>Add your WhatsApp number to create a personalized gift link. The number will be visible in the link you share, but is never built into the public source code.</p>
+  <form id="gift-form">
+    <label for="gift-number">Your WhatsApp number, including country code</label>
+    <input id="gift-number" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. +673 1234567" required>
+    <button type="submit" class="gold-button">Create gift link</button>
+  </form>
+  <label for="gift-link">Link to share with Little Star</label>
+  <textarea id="gift-link" rows="3" readonly placeholder="Your personalized link will appear here"></textarea>
+  <button type="button" id="gift-copy" class="keepsake-secondary" disabled>Copy gift link</button>
+  <p id="gift-status" role="status"></p>
+</dialog>
 <div class="sr-only" id="announcement" role="status"></div>
 <script src="story.js"></script>
 <script src="flip.js"></script>
+<script src="keepsake.js"></script>
+<script src="guestbook.js"></script>
 </body></html>

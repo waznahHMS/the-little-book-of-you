@@ -47,7 +47,7 @@ default:return cover();
 }}
 function render(animate=false){
 turning=animate;stage.innerHTML=contents();turning=false;
-nav.hidden=state.page===0;$('path-button').hidden=state.page===0;
+nav.hidden=state.page===0;document.body.classList.toggle('is-reading',state.page!==0);$('path-button').hidden=state.page===0;
 $('prev').disabled=false;$('prev').textContent=state.page===1?'Close book':'Previous page';
 $('next').textContent=state.page===8?'Close the book':'Turn page';$('next').disabled=(state.page===1&&!state.relationship)||(state.page===2&&!state.duration);$('flip-hint').textContent=$('next').disabled?(state.page===1?'Choose your story to continue':'Choose a season to continue'):'Drag a page corner or swipe';
 $('progress').innerHTML=chapters.slice(1).map((c,i)=>`<span class="progress-dot ${i+1===state.page?'current':i+1<state.page?'past':''}" title="${c}"></span>`).join('')+`<span class="progress-text">${state.page} / 8</span>`;
@@ -64,10 +64,10 @@ stage.addEventListener('click',async e=>{
 const b=e.target.closest('[data-action]');if(!b)return;const a=b.dataset.action,i=b.dataset.id;
 if(a==='open'){const cover=stage.querySelector('.cover');if(cover&&!reduced){if(cover.classList.contains('opening'))return;cover.classList.add('opening');sparkleSound();setTimeout(()=>go(1),480)}else go(1)}
 else if(a==='continue')go(state.progress);
-else if(a==='relationship'){if(state.relationship!==i){state.relationship=i;state.stars=[];state.wishes=[];state.letter=false;state.lantern=false;state.progress=1;currentStar=null;currentWish=null}render();stage.querySelector('[data-id="'+i+'"]').focus();speak('Story selected: '+path().name)}
-else if(a==='duration'){state.duration=i;render();stage.querySelector('[data-id="'+i+'"]').focus();speak('Time selected: '+duration().name)}
-else if(a==='star'){currentStar=Number(i);if(!state.stars.includes(currentStar))state.stars.push(currentStar);render();stage.querySelector('[data-action="star"][data-id="'+i+'"]').focus();sparkleSound()}
-else if(a==='wish'){currentWish=Number(i);if(!state.wishes.includes(currentWish))state.wishes.push(currentWish);render();stage.querySelector('[data-action="wish"][data-id="'+i+'"]').focus();sparkleSound()}
+else if(a==='relationship'){if(state.relationship!==i){state.relationship=i;state.stars=[];state.wishes=[];state.letter=false;state.lantern=false;state.progress=1;currentStar=null;currentWish=null}render();stage.querySelector('[data-id="'+i+'"]').focus({preventScroll:true});speak('Story selected: '+path().name)}
+else if(a==='duration'){state.duration=i;render();stage.querySelector('[data-id="'+i+'"]').focus({preventScroll:true});speak('Time selected: '+duration().name)}
+else if(a==='star'){currentStar=Number(i);if(!state.stars.includes(currentStar))state.stars.push(currentStar);render();stage.querySelector('[data-action="star"][data-id="'+i+'"]').focus({preventScroll:true});sparkleSound()}
+else if(a==='wish'){currentWish=Number(i);if(!state.wishes.includes(currentWish))state.wishes.push(currentWish);render();stage.querySelector('[data-action="wish"][data-id="'+i+'"]').focus({preventScroll:true});sparkleSound()}
 else if(a==='letter'){state.letter=true;render();sparkleSound();speak('Your letter is open.')}
 else if(a==='lantern'){state.lantern=true;save();const token=$('lantern-token');b.disabled=true;b.classList.add('released');b.textContent='Lantern released ✧';if(token)token.classList.add('lantern-glow');sparkleSound();setTimeout(()=>{if(state.page===7)render()},1700)}
 else if(a==='download')openCelestialKeepsake();

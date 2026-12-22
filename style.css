@@ -88,3 +88,79 @@ footer{display:flex;justify-content:center;align-items:center;gap:15px;flex-wrap
 
 /* Optional private guestbook form */
 .tally-link{display:inline-flex;align-items:center;text-decoration:none;text-align:center;line-height:1.2}.tally-link:focus-visible{outline:2px solid #906936;outline-offset:3px}
+
+
+/* Keep the reader controls anchored to the viewport instead of the book's
+   changing height. Reserve the same space below the footer so no content is
+   hidden behind the navigation on long or short pages. */
+:root{
+  --reader-nav-height:72px;
+  --reader-nav-offset:max(12px,env(safe-area-inset-bottom,0px));
+}
+body.is-reading{
+  padding-bottom:calc(var(--reader-nav-height) + var(--reader-nav-offset) + 12px);
+}
+#navigation{
+  position:fixed;
+  bottom:var(--reader-nav-offset);
+  left:50%;
+  transform:translateX(-50%);
+  width:min(1080px,calc(100% - 32px));
+  height:var(--reader-nav-height);
+  box-sizing:border-box;
+  display:grid;
+  grid-template-columns:160px minmax(0,1fr) 160px;
+  align-items:center;
+  gap:12px;
+  padding:8px 10px;
+  z-index:30;
+  border:1px solid #cdaa6859;
+  border-radius:8px;
+  background:#102921ef;
+  backdrop-filter:blur(12px);
+  box-shadow:0 6px 24px #0009;
+}
+#navigation .nav-button{
+  width:100%;
+  min-width:0;
+  height:46px;
+  padding:6px 10px;
+  line-height:1.15;
+  transition:background .2s,color .2s,opacity .2s;
+}
+#navigation .reading-status{
+  display:grid;
+  grid-template-rows:30px 14px;
+  align-items:center;
+  justify-items:center;
+  gap:3px;
+  min-width:0;
+}
+#navigation #flip-hint{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-width:0;
+  max-width:100%;
+  margin:0;
+  text-align:center;
+}
+#navigation #progress{
+  height:14px;
+  flex-wrap:nowrap;
+}
+@media(max-width:760px){
+  :root{--reader-nav-height:74px;--reader-nav-offset:max(9px,env(safe-area-inset-bottom,0px));}
+  #navigation{
+    width:calc(100% - 18px);
+    grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr);
+    gap:5px;
+    padding:7px;
+  }
+  #navigation .nav-button{height:46px;padding:5px 4px;font-size:12px;}
+  #navigation #flip-hint{font-size:11px;line-height:1.2;}
+  #navigation #progress{gap:4px;}
+}
+@media(max-width:340px){
+  #navigation #progress{gap:3px;}
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#142521"><meta name="description" content="An enchanted little book for someone who makes the world brighter.">
+<title>The Little Book of You</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="world" aria-hidden="true"></div><canvas id="dust" aria-hidden="true"></canvas>
+<header class="topbar"><button class="wordmark" id="home" aria-label="Return to book cover"><span class="little-moon">☾</span><span>THE LITTLE BOOK<br><i>of You</i></span></button><div class="top-right"><button id="sound" class="small-btn" aria-pressed="false" aria-label="Toggle gentle music"><span id="sound-icon">♫</span> <span id="sound-label">Sound off</span></button><button class="small-btn" id="path-button" hidden>✧ Change story</button></div></header>
+<main id="experience" aria-live="off">
+<div id="stage"></div>
+<nav id="navigation" hidden aria-label="Story navigation"><button id="prev" class="nav-button">Previous page</button><div class="reading-status"><span id="flip-hint">Drag a page corner or swipe</span><div id="progress" aria-label="Reading progress"></div></div><button id="next" class="nav-button primary">Turn page <span aria-hidden="true">›</span></button></nav>
+</main>
+<footer><span>Made with a little magic, for you.</span><button id="about" class="text-btn">About this book</button></footer>
+<dialog id="about-dialog"><div class="dialog-ornament">✧</div><h2>A little book, a little magic.</h2><p>This is a small gift from Waz. Your chosen relationship and reading progress stay on this device. Nothing is sent to the author automatically.</p><p>Use the sound switch if you wish. You can change your story at any time. No real name is needed.</p><button id="close-dialog" class="gold-button">Return to the story</button></dialog>
+<div class="sr-only" id="announcement" role="status"></div>
+<script src="story.js"></script>
+<script src="flip.js"></script>
+</body></html>

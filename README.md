@@ -12,7 +12,7 @@ Open an enchanted book, choose the relationship you share with the author and se
 - Interactive 3D paper-turn animations: drag either folded corner, tap a corner or swipe on a touch screen.
 - Hidden constellation messages, wish bottles, a sealed letter and a lantern release.
 - A procedural celestial keepsake matched to each relationship, with three color palettes per path and randomized starfields. Preview, regenerate and save a 1080 × 1500 PNG.
-- An optional guestbook that can open a prefilled WhatsApp message for the author.
+- An optional guestbook with a prefilled WhatsApp message, a copy-note action and a published [Tally form](https://tally.so/r/e5E6ox) for anonymous or nicknamed submissions.
 - Optional synthesized ambient music, keyboard navigation and reduced-motion support.
 
 ## Run locally
@@ -48,7 +48,7 @@ HTML5, CSS3, vanilla JavaScript, Canvas API, Pointer Events, Web Audio API and l
 
 ## Privacy
 
-Relationship selections, reading progress and guestbook drafts are stored on the recipient's device. Notes are never sent automatically. The recipient can copy a note or open WhatsApp with the note prefilled, review it and press Send. No phone number is embedded in the source code.
+Relationship selections, reading progress and guestbook drafts are stored on the recipient's device. Notes are never sent automatically. The recipient can copy a note or open WhatsApp with the note prefilled, review it and press Send. They may instead open the external Tally form and explicitly submit a note, which is stored by Tally and visible to the form owner. Drafts are not transferred automatically. No phone number is embedded in the source code.
 
 ## Prepare a gift link
 
@@ -58,11 +58,13 @@ Relationship selections, reading progress and guestbook drafts are stored on the
 
 The destination number is included in the link's URL fragment (`#wa=...`), so the recipient can see it. Do not share your personalized link in a public GitHub repository or showcase. Use the unpersonalized site URL for public demos; without a destination number, the guestbook opens WhatsApp's contact selection.
 
-The storybook itself is frontend-only. WhatsApp is an optional external messaging service.
+The storybook itself is frontend-only. WhatsApp and Tally are optional external services; no API key or personal phone number is committed.
 
 ## Deployment
 
 Deploy the repository root to any static hosting provider, such as GitHub Pages, Netlify or Vercel. No build command is needed.
+
+For **GitHub Pages**, go to this repository's Settings → Pages, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save. GitHub will show the generated public website URL once deployment is complete. Every change to `main` will flow into that hosted website.
 
 ## Testing
 

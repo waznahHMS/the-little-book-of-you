@@ -85,3 +85,6 @@ footer{display:flex;justify-content:center;align-items:center;gap:15px;flex-wrap
 .gift-setup-dialog .gold-button{margin-top:9px;width:100%;padding:11px 14px}
 .gift-setup-dialog #gift-copy{width:100%;margin-top:9px}
 .gift-setup-dialog #gift-status{margin-top:10px}
+
+/* Optional private guestbook form */
+.tally-link{display:inline-flex;align-items:center;text-decoration:none;text-align:center;line-height:1.2}.tally-link:focus-visible{outline:2px solid #906936;outline-offset:3px}

@@ -4,6 +4,14 @@
 
 An interactive, fairytale-inspired digital gift by Waz for **Aenox Sprint #03: Wrapped in Code**. The recipient is called **Little Star**, a gender-neutral alias.
 
+## Aenox Sprint #03 submission — recipient privacy
+
+I shared this digital gift with people in my life, but most were not comfortable with having their reactions shared publicly. I respect their decision, so I have chosen not to include a recipient reaction video in my submission.
+
+The project walkthrough demonstrates the actual website and its interactive features. It does not depict or claim to be a genuine recipient reaction. No private messages, identifying details or reaction footage are published without permission.
+
+**Live demo:** [The Little Book of You](https://the-little-book-of-you.waznah-connect.workers.dev/)
+
 ## The experience
 
 Open an enchanted book, choose the relationship you share with the author and select how long your stories have been intertwined. Your answers shape the chapter illustrations, appreciation messages and final letter.

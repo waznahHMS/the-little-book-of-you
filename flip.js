@@ -14,7 +14,7 @@ function clearFlip(){
   clearTimeout(flipSession.timer);flipSession=null;
 }
 function visualCopy(node){
-  const copy=node.cloneNode(true);
+  const copy=node.cloneNode(true);copy.inert=true;copy.setAttribute("aria-hidden","true");
   const orig=node.querySelectorAll('canvas'),clone=copy.querySelectorAll('canvas');
   orig.forEach((canvas,i)=>{if(clone[i]){clone[i].width=canvas.width;clone[i].height=canvas.height;clone[i].getContext('2d').drawImage(canvas,0,0)}});
   copy.querySelectorAll('.flip-corner,.page-leaf,.flip-under').forEach(el=>el.remove());
@@ -29,6 +29,7 @@ function destinationBook(target){
   try{state.page=target;holder.innerHTML=contents()}finally{state.page=original}
   const result=holder.querySelector('.book');
   result.querySelectorAll('canvas[data-scene]').forEach(canvas=>drawScene(canvas,canvas.dataset.scene));
+  const season=result.querySelector('select');if(season)season.value=duration().id;
   const note=result.querySelector('textarea');if(note)note.value=state.note;
   return result;
 }

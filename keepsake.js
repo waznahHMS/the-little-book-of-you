@@ -163,7 +163,9 @@
     ornament(70,70,1,1,warm);ornament(1010,70,-1,1,warm);ornament(70,1430,1,-1,warm);ornament(1010,1430,-1,-1,warm);
     line(340,950,472,950,alpha(warm,.55));line(608,950,740,950,alpha(warm,.55));spark(540,950,14,warm);spark(510,950,5,cold,false);spark(570,950,5,cold,false);
     fitText(item.title,1028,870,70,'#fff2d5');
-    fitText(item.line,1085,870,29,cold,true);
+    const titles=chosen().map(m=>m[0]);
+    fitText(titles.slice(0,2).join(' · '),1076,870,29,cold,true);
+    if(titles.length>2)fitText(titles.slice(2).join(' · '),1110,870,29,cold,true);
     fitText('FOR LITTLE STAR',1152,870,26,warm);
     const q=path().quote.replace(/^“|”$/g,'');const lines=wrapped('“'+q+'”',850,36);
     lines.forEach((l,i)=>fitText(l,1212+i*47,855,36,'#f6ebd7',true));
@@ -171,7 +173,7 @@
     const serial=seed.toString(16).toUpperCase().padStart(8,'0').slice(0,8);
     fitText('CELESTIAL KEEPSAKE  ·  '+serial,1420,850,18,alpha(cold,.7));
     $k('keepsake-name').textContent=item.title+' · '+variant;
-    $k('keepsake-caption').textContent='A universe inspired by your chosen connection. Generate another sky to discover a new color palette.';
+    $k('keepsake-caption').textContent='Your chosen moments appear on this picture. It’s made in your browser. Save it only if you’d like to.';
     canvas.setAttribute('aria-label',item.title+', '+variant+' celestial keepsake for Little Star');
   }
   function show(){

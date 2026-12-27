@@ -40,7 +40,7 @@ Recipients can choose between seven relationship paths:
 - Mentor
 - A connection beyond labels
 
-Their selections shape the chapter illustrations, appreciation messages and final letter.
+After choosing a relationship, pick one or more of four moments, or choose all four. Each unlocks a line in the letter and a matching wish. The time question is optional. Seven relationships × 15 sets of moments × five time settings give 525 letter combinations. Selected moments appear on the saved picture.
 
 ### 02. An Interactive Storybook
 
@@ -70,7 +70,7 @@ Recipients may leave an optional message for the author through:
 
 - A prefilled WhatsApp message
 - A copy-note action
-- An external [Tally guestbook](https://tally.so/r/e5E6ox) supporting anonymous or nicknamed submissions
+- An external [Tally guestbook](https://tally.so/r/e5E6ox) with an optional nickname
 
 Participation is entirely voluntary.
 
@@ -176,7 +176,8 @@ Relationship selections, reading progress and guestbook drafts are stored on the
 - Tally submissions require an explicit submission action.
 - Notes submitted through Tally are stored by Tally and accessible to the form owner.
 - No personal phone number is embedded in the source code.
-- Guestbook drafts are not automatically transferred to external services.
+- Opening WhatsApp passes the draft to WhatsApp before you press Send. Tally opens separately without the draft. Anyone with the personalized link can see and change the number, so verify it first.
+- Drafts remain in the browser after closing the book. Use Clear draft on a shared device or confirm a fresh start to remove your note.
 
 WhatsApp and Tally are optional third-party services. Recipients can complete the storybook without using either service.
 

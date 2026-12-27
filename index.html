@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#142521"><meta name="description" content="An enchanted little book for someone who makes the world brighter.">
-<title>The Little Book of You</title><link rel="stylesheet" href="style.css?v=nav-stable-2">
+<title>The Little Book of You</title><link rel="stylesheet" href="style.css?v=moments-1">
 </head>
 <body>
 <div class="world" aria-hidden="true"></div><canvas id="dust" aria-hidden="true"></canvas>
@@ -13,19 +13,21 @@
 <nav id="navigation" hidden aria-label="Story navigation"><button id="prev" class="nav-button">Previous page</button><div class="reading-status"><span id="flip-hint">Drag a page corner or swipe</span><div id="progress" aria-label="Reading progress"></div></div><button id="next" class="nav-button primary">Turn page <span aria-hidden="true">›</span></button></nav>
 </main>
 <footer><span>Made with a little magic, for you.</span><button id="about" class="text-btn">About this book</button></footer>
-<dialog id="about-dialog"><div class="dialog-ornament">✧</div><h2>A little book, a little magic.</h2><p>This is a small gift from Waz. Your chosen relationship, reading progress and draft note stay on this device. A note reaches Waz only if you choose to send it through WhatsApp, submit the external Tally guestbook or share it manually. Tally stores submitted notes for the form owner. No real name is required.</p><p>Use the sound switch if you wish. You can change your story at any time. No real name is needed.</p><button id="close-dialog" class="gold-button">Return to the story</button></dialog>
+<dialog id="about-dialog"><div class="dialog-ornament">✧</div><h2>A little book, a little magic.</h2><p>I made this for you, Little Star. You don’t owe me a reply.</p><p>Your choices, progress and unfinished note stay in this browser. You can clear your draft on the last page.</p><p>Opening WhatsApp shares the draft with WhatsApp. You decide whether to press Send. Tally stores submitted guestbook notes for me. You can leave your name blank.</p><p>With warmth, Waz ♡</p><button> id="close-dialog" class="gold-button">Return to the story</button></dialog>
 <dialog id="keepsake-dialog" class="keepsake-dialog" aria-labelledby="keepsake-name">
   <div class="keepsake-top"><span>✧ CELESTIAL KEEPSAKE</span><button type="button" id="keepsake-close" class="keepsake-close" aria-label="Close keepsake preview">×</button></div>
   <h2 id="keepsake-name">Your little universe</h2>
   <p id="keepsake-caption">A unique piece of the night sky, made for you.</p>
   <div class="keepsake-frame"><canvas id="keepsake-canvas" role="img" width="1080" height="1500"></canvas></div>
-  <div class="keepsake-actions"><button type="button" id="keepsake-regenerate" class="keepsake-secondary">Generate another sky</button><button type="button" id="keepsake-save" class="gold-button">Save PNG</button></div>
+  <div class="keepsake-actions"><button type="button" id="keepsake-regenerate" class="keepsake-secondary">Discover another sky</button><button type="button" id="keepsake-save" class="gold-button">Save my keepsake</button></div>
   <p id="keepsake-status" role="status"></p>
 </dialog>
 <dialog id="gift-setup-dialog" class="keepsake-dialog gift-setup-dialog" aria-labelledby="gift-setup-title">
   <div class="keepsake-top"><span>✧ AUTHOR'S DESK</span><button type="button" id="gift-close" class="keepsake-close" aria-label="Close gift setup">×</button></div>
   <h2 id="gift-setup-title">Prepare a gift link</h2>
-  <p>Add your WhatsApp number to create a personalized gift link. The number will be visible in the link you share, but is never built into the public source code.</p>
+  <p>Add your own number if you’d like replies to open in your WhatsApp chat. Anyone who gets the link can see your number, even if it’s forwarded. Share it only with someone you trust.</p>
+  <p>The book creates this link in your browser. You can also share it without a number.</p>
+  <button type="button" id="gift-plain" class="keepsake-secondary">Use a link without my number</button>
   <form id="gift-form">
     <label for="gift-number">Your WhatsApp number, including country code</label>
     <input id="gift-number" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. +673 1234567" required>
@@ -37,8 +39,8 @@
   <p id="gift-status" role="status"></p>
 </dialog>
 <div class="sr-only" id="announcement" role="status"></div>
-<script src="story.js?v=8455af9"></script>
-<script src="flip.js"></script>
-<script src="keepsake.js"></script>
-<script src="guestbook.js"></script>
+<script src="story.js?v=moments-1"></script>
+<script src="flip.js?v=moments-1"></script>
+<script src="keepsake.js?v=moments-1"></script>
+<script src="guestbook.js?v=moments-1"></script>
 </body></html>

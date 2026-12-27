@@ -226,11 +226,10 @@ Some feelings are difficult to put into words. This little storybook is one way 
 
 ---
 **Made with warmth, for Little Star.**
+*Some stars shine without ever knowing how much light they bring.*
 
 
 P.s:
 
 <img width="897" height="266" alt="image" src="https://github.com/user-attachments/assets/acb5b8d4-58ce-4734-a53c-3c331f15f5fd" />
 (one of many users is consent about sharing their responds)
-
-*Some stars shine without ever knowing how much light they bring.*

@@ -68,12 +68,6 @@ The destination number is included in the link's URL fragment (`#wa=...`), so th
 
 The storybook itself is frontend-only. WhatsApp and Tally are optional external services; no API key or personal phone number is committed.
 
-## Deployment
-
-Deploy the repository root to any static hosting provider, such as GitHub Pages, Netlify or Vercel. No build command is needed.
-
-For **GitHub Pages**, go to this repository's Settings → Pages, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save. GitHub will show the generated public website URL once deployment is complete. Every change to `main` will flow into that hosted website.
-
 ## Testing
 
 Forward and backward corner drags, cancelled turns, corner taps and fallback navigation were verified in desktop Chrome. The family keepsake preview and regeneration were verified in desktop Chrome, as was personalized WhatsApp gift-link creation using a sample number. No WhatsApp message was sent during testing. Touch gestures are implemented for mobile and tablet, but should be checked on physical devices before the final sprint submission.

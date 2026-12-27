@@ -2,7 +2,7 @@
 
 * A little magic for someone who makes this world a little better.*
 
-**Aenox Sprint #03: Wrapped in Code | Solo Project by Waz**
+**Aenox Sprint #03: Wrapped in Code | Solo Project by Waz/Key**
 
 [Explore the Live Experience](https://the-little-book-of-you.waznah-connect.workers.dev/)
 
